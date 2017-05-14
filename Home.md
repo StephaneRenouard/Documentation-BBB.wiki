@@ -15,7 +15,7 @@ Under linux:
 then sync
 `sync`
 
-
+https://askubuntu.com/questions/721495/how-do-i-flash-snappy-ubuntu-core-onto-a-beaglebone-blacks-emmc
 
 
 
